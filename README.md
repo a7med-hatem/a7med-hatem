@@ -3,7 +3,7 @@
 </h1>
 
 <p align="center">
-  Microsoft Certified: Fabric Data Engineer Associate (DP-700) • Data Engineer
+  Data Engineer
 </p>
 
 ---
@@ -86,5 +86,5 @@ Whether it’s writing clean ETL workflows, designing Star Schemas and Data Mart
 ---
 
 <p align="center">
-  ⭐️ <strong>Focused on Data Engineering, Cloud Lakehouse Architectures & Scalable ETL Pipelines.</strong>
+  ⭐️ <strong>Tools change, logic stays — focused on solving the right problems cleanly.</strong>
 </p>
